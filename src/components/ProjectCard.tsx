@@ -1,15 +1,14 @@
-import React from 'react';
-import { Project } from '../data/projects';
+import type { Project } from '../data/projects';
 
 interface ProjectCardProps {
   project: Project;
 }
 
-const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
+const ProjectCard = ({ project }: ProjectCardProps) => {
   return (
     <article 
       className="group bg-dark-card rounded-2xl overflow-hidden hover:shadow-xl transition-shadow duration-300 border dark-border"
-      tabIndex="0"
+      tabIndex={0}
     >
       <div className="relative h-64 bg-gradient-to-br from-card to-dark-card flex items-center justify-center">
         <p className="text-muted text-sm capitalize">{project.tag}</p>

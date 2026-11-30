@@ -1,13 +1,4 @@
-import React from 'react';
-import { Sun, Moon, Star } from 'lucide-react';
-
-interface HeroProps {
-  name: string;
-  role: string;
-  description: string;
-}
-
-const Hero: React.FC<HeroProps> = ({ name, role, description }) => {
+const Hero = ({ name, description }: { name: string; description: string }) => {
   return (
     <section className="min-h-screen relative py-20 px-6 pb-12">
       <div className="max-w-7xl mx-auto text-center">

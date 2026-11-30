@@ -1,12 +1,4 @@
-import React from 'react';
-import { User, GraduationCap, Briefcase } from 'lucide-react';
-
-interface AboutProps {
-  bio: string;
-  objectives: string[];
-}
-
-const About: React.FC<AboutProps> = ({ bio, objectives }) => {
+const About = ({ bio, objectives }: { bio: string; objectives: string[] }) => {
   return (
     <section id="sobre" className="py-24 px-6 relative">
       <div className="max-w-7xl mx-auto">

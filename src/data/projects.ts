@@ -13,7 +13,7 @@ export const projects: Project[] = [
     description: "Desenvolvimento de um site institucional para apresentar serviços de psicologia, com formulário de agendamento via WhatsApp, carrossel de depoimentos e layout responsivo.",
     repo: "https://github.com/JpMouradev0/Site-Dra.-Simone",
     technologies: ["HTML5", "CSS3", "JavaScript"],
-    tag: "Web / Institucional"
+    tag: "Web"
   },
   {
     title: "Organizador de Estudos",
@@ -27,15 +27,6 @@ export const projects: Project[] = [
     description: "Scripts de automação e desenvolvimento em Python voltados para resolução de problemas eficientes.",
     repo: "https://github.com/JpMouradev0/Projeto-de-python",
     technologies: ["Python"],
-    tag: "Automação / Scripting"
+    tag: "Automação"
   }
-];
-
-export const skills = [
-  { name: "JavaScript", category: "Linguagens" },
-  { name: "Python", category: "Linguagens" },
-  { name: "HTML5", category: "Frontend" },
-  { name: "CSS3", category: "Frontend" },
-  { name: "Git", category: "Ferramentas" },
-  { name: "GitHub", category: "Ferramentas" }
 ];

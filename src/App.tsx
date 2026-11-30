@@ -1,4 +1,3 @@
-import React from 'react';
 import Header from './components/Header';
 import Hero from './sections/Hero';
 import About from './sections/About';
@@ -13,7 +12,6 @@ function App() {
       <main>
         <Hero 
           name="João Moura" 
-          role="Desenvolvedor" 
           description="Desenvolvedor focado em criar soluções práticas e eficientes. Com experiência em Python, JavaScript, HTML e CSS, transformo ideias em produtos digitais funcionais."
         />
         <About 
